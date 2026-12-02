@@ -24,6 +24,13 @@
 /experiments/xboost + yolo map .ipynb
 /experiments/yolo xboost.ipynb
 
+# Exclude large trained model weights
+/soil data/my work/saved_models/SQI_Class_RandomForest.joblib
+/soil data/my work/saved_models/Soil_Condition_RandomForest.joblib
+/soil data/my work/saved_models/PH_Class_RandomForest.joblib
+
+/experiments/FasterRCNN_ResNet50_FPN/checkpoints/best_model.pth
+
 # Python cache and environments
 __pycache__/
 *.pyc
