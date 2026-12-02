@@ -1,0 +1,39 @@
+# Excluded main directories
+/un_merged/
+/todo/
+/test/
+/prev_py/
+/merged_dataset/
+/grad_cam/
+
+# Excluded soil data
+/soil data/01_Data_Cleaning.ipynb
+/soil data/02_SQI_PCA.ipynb
+/soil data/03_PH_and_Temperature_Classification.ipynb
+/soil data/04_Baseline_Model_Experiments.ipynb
+/soil data/Audit/
+/soil data/Baseline_Models/
+/soil data/README.txt
+/soil data/requirements.txt
+/soil data/my note on soil test.txt
+
+# Excluded XGBoost experiments
+/experiments/XGBoost_Classification/
+/experiments/final_evaluation + xg boost/
+/experiments/ssdlite+xgboost.ipynb
+/experiments/xboost + yolo map .ipynb
+/experiments/yolo xboost.ipynb
+
+# Python cache and environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
